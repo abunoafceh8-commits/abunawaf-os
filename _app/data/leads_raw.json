@@ -1,23 +1,23 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T20:15:34+00:00",
+  "generated_at": "2026-12-07T07:35:48+00:00",
   "window_hours": 48,
   "window_used_hours": 48,
   "widened": false,
   "inside_window": 0,
-  "older_count": 3,
+  "older_count": 2,
   "undated_count": 18,
   "focus": "x",
   "queries": 632,
-  "raw_results": 206,
-  "x_status_found": 0,
-  "x_profiles_found": 0,
-  "unique_leads": 21,
-  "from_archive": 21,
+  "raw_results": 460,
+  "x_status_found": 1,
+  "x_profiles_found": 2,
+  "unique_leads": 20,
+  "from_archive": 20,
   "hot": 7,
-  "x_leads": 4,
+  "x_leads": 3,
   "engine": "Bing RSS + Yahoo + Google News + X Syndication",
-  "elapsed_s": 237
+  "elapsed_s": 208
  },
  "leads": [
   {
@@ -36,7 +36,7 @@
     "فيسبوك"
    ],
    "query": "news",
-   "age_hours": 591.9,
+   "age_hours": 603.2,
    "created_at": "",
    "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
    "fresh": false
@@ -56,30 +56,9 @@
     "ضمير شخصي"
    ],
    "query": "site:x.com هكروا حسابي",
-   "age_hours": 684.2,
+   "age_hours": 695.5,
    "created_at": "2026-11-08T08:06:15.000Z",
    "author": "Al3sh103",
-   "action": "راقب المنشور",
-   "fresh": false
-  },
-  {
-   "id": "2118867369141690639",
-   "title": "الملكة شهد on X: \"حسابي محظور من الاكسبلور وش الحل؟\"",
-   "url": "https://x.com/pinx5s/status/2118867369141690639",
-   "snippet": "الملكة شهد on X: \"حسابي محظور من الاكسبلور وش الحل؟\"",
-   "platform": "X (تويتر)",
-   "kind": "منشور/موضوع",
-   "service": "استعادة حساب مسروق",
-   "score": 43,
-   "tier": "مراقبة",
-   "signals": [
-    "محظور",
-    "ضمير شخصي"
-   ],
-   "query": "site:x.com حسابي محظور",
-   "age_hours": 715.4,
-   "created_at": "",
-   "author": "",
    "action": "راقب المنشور",
    "fresh": false
   },
