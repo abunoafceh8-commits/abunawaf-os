@@ -1,23 +1,23 @@
 {
  "meta": {
-  "generated_at": "2026-12-08T02:17:35+00:00",
+  "generated_at": "2026-12-08T23:25:31+00:00",
   "window_hours": 48,
   "window_used_hours": 48,
   "widened": false,
   "inside_window": 0,
-  "older_count": 2,
+  "older_count": 1,
   "undated_count": 18,
   "focus": "x",
   "queries": 632,
-  "raw_results": 221,
+  "raw_results": 169,
   "x_status_found": 0,
   "x_profiles_found": 0,
-  "unique_leads": 20,
-  "from_archive": 20,
+  "unique_leads": 19,
+  "from_archive": 19,
   "hot": 7,
-  "x_leads": 3,
+  "x_leads": 2,
   "engine": "Bing RSS + Yahoo + Google News + X Syndication",
-  "elapsed_s": 193
+  "elapsed_s": 213
  },
  "leads": [
   {
@@ -36,30 +36,9 @@
     "فيسبوك"
    ],
    "query": "news",
-   "age_hours": 621.9,
+   "age_hours": 643.0,
    "created_at": "",
    "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
-   "fresh": false
-  },
-  {
-   "id": "2119340710038249882",
-   "title": "مره رمسني هكر يسالني لو عادي يهكر حسابي حليله والله",
-   "url": "https://x.com/Al3sh103/status/2119340710038249882",
-   "snippet": "مره رمسني هكر يسالني لو عادي يهكر حسابي حليله والله",
-   "platform": "X (تويتر)",
-   "kind": "منشور/موضوع",
-   "service": "اختراق/تحصين",
-   "score": 42,
-   "tier": "مراقبة",
-   "signals": [
-    "هكر",
-    "ضمير شخصي"
-   ],
-   "query": "site:x.com هكروا حسابي",
-   "age_hours": 714.2,
-   "created_at": "2026-11-08T08:06:15.000Z",
-   "author": "Al3sh103",
-   "action": "راقب المنشور",
    "fresh": false
   },
   {
