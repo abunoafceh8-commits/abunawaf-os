@@ -1,17 +1,33 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T10:41:36",
+  "generated_at": "2026-12-09T10:56:30",
   "queries_used": 714,
   "engines": [
    "Google Suggest (hl=ar, gl=sa)",
    "Bing Suggest (market=ar-SA)"
   ],
   "seeds": 52,
-  "total_keywords": 860
+  "total_keywords": 867
  },
  "keywords": [
   {
    "keyword": "استرجاع حساب جمعية القلب السعودية برقم الهوية",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب"
+   ],
+   "popularity": 33,
+   "difficulty": 19,
+   "buyer_intent": 95,
+   "opportunity": 88.7
+  },
+  {
+   "keyword": "استرجاع حساب جمعية القلب السعودية",
    "intent": "استعادة حساب",
    "google_hits": 2,
    "bing_hits": 0,
@@ -19,30 +35,12 @@
     "google"
    ],
    "seeds": [
-    "استرجاع حساب",
-    "استرجاع حساب جمعية القلب السعودية"
+    "استرجاع حساب"
    ],
-   "popularity": 42,
-   "difficulty": 17,
+   "popularity": 40,
+   "difficulty": 21,
    "buyer_intent": 95,
-   "opportunity": 89.6
-  },
-  {
-   "keyword": "استرجاع حساب جمعية القلب السعودية",
-   "intent": "استعادة حساب",
-   "google_hits": 4,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب",
-    "استرجاع حساب جمعية القلب السعودية"
-   ],
-   "popularity": 58,
-   "difficulty": 18,
-   "buyer_intent": 95,
-   "opportunity": 89.2
+   "opportunity": 87.8
   },
   {
    "keyword": "استعادة حساب جمعية القلب السعودية",
@@ -303,6 +301,22 @@
    "opportunity": 83.2
   },
   {
+   "keyword": "استرجاع حساب قوقل نسيت كلمة السر",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب"
+   ],
+   "popularity": 33,
+   "difficulty": 19,
+   "buyer_intent": 85,
+   "opportunity": 83.2
+  },
+  {
    "keyword": "استعادة حساب شام كاش عن طريق رقم الهاتف",
    "intent": "استعادة حساب",
    "google_hits": 1,
@@ -335,6 +349,22 @@
    "opportunity": 83.2
   },
   {
+   "keyword": "استعادة حساب قوقل نسيت كلمة السر",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استعادة حساب"
+   ],
+   "popularity": 33,
+   "difficulty": 19,
+   "buyer_intent": 85,
+   "opportunity": 83.2
+  },
+  {
    "keyword": "استعادة حساب قوقل تم حذفه مؤخرا",
    "intent": "استعادة حساب",
    "google_hits": 1,
@@ -352,22 +382,6 @@
   },
   {
    "keyword": "استعادة حساب قوقل بدون رقم هاتف",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استعادة حساب"
-   ],
-   "popularity": 33,
-   "difficulty": 19,
-   "buyer_intent": 85,
-   "opportunity": 83.2
-  },
-  {
-   "keyword": "استعادة حساب قوقل نسيت كلمة السر",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -527,6 +541,22 @@
    "opportunity": 83.2
   },
   {
+   "keyword": "استعادة حساب فيسبوك عن طريق صديق",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استعادة حساب فيسبوك"
+   ],
+   "popularity": 33,
+   "difficulty": 19,
+   "buyer_intent": 85,
+   "opportunity": 83.2
+  },
+  {
    "keyword": "حسابي موقوف في بنك الراجحي",
    "intent": "استعادة حساب",
    "google_hits": 3,
@@ -559,23 +589,6 @@
    "difficulty": 20,
    "buyer_intent": 85,
    "opportunity": 82.8
-  },
-  {
-   "keyword": "استعادة حساب ابل برقم الجوال",
-   "intent": "استعادة حساب",
-   "google_hits": 2,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استعادة حساب",
-    "استعادة حساب ابل"
-   ],
-   "popularity": 40,
-   "difficulty": 21,
-   "buyer_intent": 85,
-   "opportunity": 82.3
   },
   {
    "keyword": "استرجاع حساب تلغرام بدون رقم",
@@ -930,6 +943,22 @@
    "opportunity": 81.4
   },
   {
+   "keyword": "استعادة حساب ابل برقم الجوال",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استعادة حساب ابل"
+   ],
+   "popularity": 31,
+   "difficulty": 23,
+   "buyer_intent": 85,
+   "opportunity": 81.4
+  },
+  {
    "keyword": "استعادة حساب فيسبوك تم تعطيله",
    "intent": "استعادة حساب",
    "google_hits": 1,
@@ -1013,23 +1042,6 @@
    "opportunity": 79.2
   },
   {
-   "keyword": "استعادة حساب فيسبوك مسروق",
-   "intent": "استعادة حساب",
-   "google_hits": 2,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استعادة حساب فيسبوك",
-    "استعادة حساب مسروق"
-   ],
-   "popularity": 38,
-   "difficulty": 28,
-   "buyer_intent": 85,
-   "opportunity": 79.2
-  },
-  {
    "keyword": "ابتزاز الكتروني الامن الوطني",
    "intent": "ابتزاز وتهديد",
    "google_hits": 2,
@@ -1080,7 +1092,7 @@
    "opportunity": 78.2
   },
   {
-   "keyword": "استرجاع حساب تلغرام مسروق",
+   "keyword": "استرجاع حساب تلغرام محظور",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -1096,7 +1108,7 @@
    "opportunity": 78.2
   },
   {
-   "keyword": "استرجاع حساب تلغرام محظور",
+   "keyword": "استرجاع حساب تلغرام مسروق",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -1121,6 +1133,22 @@
    ],
    "seeds": [
     "استرجاع حساب تلجرام"
+   ],
+   "popularity": 29,
+   "difficulty": 30,
+   "buyer_intent": 85,
+   "opportunity": 78.2
+  },
+  {
+   "keyword": "استعادة حساب فيسبوك مسروق",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استعادة حساب مسروق"
    ],
    "popularity": 29,
    "difficulty": 30,
@@ -1160,22 +1188,6 @@
    "opportunity": 78.2
   },
   {
-   "keyword": "ابتزاز عاطفي in english",
-   "intent": "ابتزاز وتهديد",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "ابتزاز"
-   ],
-   "popularity": 29,
-   "difficulty": 30,
-   "buyer_intent": 85,
-   "opportunity": 78.2
-  },
-  {
    "keyword": "ابتزاز الكتروني في عمان",
    "intent": "ابتزاز وتهديد",
    "google_hits": 1,
@@ -1193,6 +1205,22 @@
   },
   {
    "keyword": "استرجاع حساب ابل مقفل",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب"
+   ],
+   "popularity": 29,
+   "difficulty": 30,
+   "buyer_intent": 85,
+   "opportunity": 78.2
+  },
+  {
+   "keyword": "استرجاع حساب التانجو القديم",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -1241,6 +1269,22 @@
   },
   {
    "keyword": "استرجاع حساب شي ان",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب"
+   ],
+   "popularity": 29,
+   "difficulty": 30,
+   "buyer_intent": 85,
+   "opportunity": 78.2
+  },
+  {
+   "keyword": "استرجاع حساب شخص متوفي",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -1385,6 +1429,22 @@
   },
   {
    "keyword": "استعادة حساب ايبك قيمز",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استعادة حساب"
+   ],
+   "popularity": 29,
+   "difficulty": 30,
+   "buyer_intent": 85,
+   "opportunity": 78.2
+  },
+  {
+   "keyword": "استعادة حساب اوت لوك",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -1998,24 +2058,6 @@
    "opportunity": 76.5
   },
   {
-   "keyword": "استرجاع حساب سناب شات عن طريق اسم المستخدم",
-   "intent": "استعادة حساب",
-   "google_hits": 5,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب",
-    "استرجاع حساب سناب شات",
-    "استرجاع حساب سناب شات عن طريق اسم المستخدم"
-   ],
-   "popularity": 69,
-   "difficulty": 35,
-   "buyer_intent": 85,
-   "opportunity": 76.0
-  },
-  {
    "keyword": "استرجاع حساب روبلوكس",
    "intent": "استعادة حساب",
    "google_hits": 2,
@@ -2079,6 +2121,42 @@
     "استرجاع حساب",
     "استرجاع حساب تيك توك",
     "استرجاع حساب تيك توك عن طريق الاسم"
+   ],
+   "popularity": 60,
+   "difficulty": 36,
+   "buyer_intent": 85,
+   "opportunity": 75.6
+  },
+  {
+   "keyword": "استرجاع حساب سناب شات عن طريق اسم المستخدم",
+   "intent": "استعادة حساب",
+   "google_hits": 4,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب",
+    "استرجاع حساب سناب شات",
+    "استرجاع حساب سناب شات عن طريق اسم المستخدم"
+   ],
+   "popularity": 60,
+   "difficulty": 36,
+   "buyer_intent": 85,
+   "opportunity": 75.6
+  },
+  {
+   "keyword": "استرجاع حساب تيك توك بدون رقم هاتف وايميل",
+   "intent": "استعادة حساب",
+   "google_hits": 4,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب",
+    "استرجاع حساب تيك توك",
+    "استرجاع حساب تيك توك بدون رقم هاتف وايميل"
    ],
    "popularity": 60,
    "difficulty": 36,
@@ -2587,22 +2665,6 @@
    "opportunity": 75.1
   },
   {
-   "keyword": "استرجاع حساب الراجحي",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب"
-   ],
-   "popularity": 27,
-   "difficulty": 37,
-   "buyer_intent": 85,
-   "opportunity": 75.1
-  },
-  {
    "keyword": "استرجاع حساب شاومي",
    "intent": "استعادة حساب",
    "google_hits": 1,
@@ -2636,22 +2698,6 @@
   },
   {
    "keyword": "استرجاع حساب قوقل",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب"
-   ],
-   "popularity": 27,
-   "difficulty": 37,
-   "buyer_intent": 85,
-   "opportunity": 75.1
-  },
-  {
-   "keyword": "استرجاع حساب قديم",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -2923,22 +2969,6 @@
    "opportunity": 75.1
   },
   {
-   "keyword": "استعادة حساب نور",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استعادة حساب"
-   ],
-   "popularity": 27,
-   "difficulty": 37,
-   "buyer_intent": 85,
-   "opportunity": 75.1
-  },
-  {
    "keyword": "استعادة حساب نتفلكس",
    "intent": "استعادة حساب",
    "google_hits": 1,
@@ -2956,6 +2986,22 @@
   },
   {
    "keyword": "استعادة حساب نون",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استعادة حساب"
+   ],
+   "popularity": 27,
+   "difficulty": 37,
+   "buyer_intent": 85,
+   "opportunity": 75.1
+  },
+  {
+   "keyword": "استعادة حساب نور",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -3048,23 +3094,6 @@
    "seeds": [
     "استرجاع حساب سناب شات",
     "استرجاع حساب سناب شات بدون رقم الجوال"
-   ],
-   "popularity": 51,
-   "difficulty": 38,
-   "buyer_intent": 85,
-   "opportunity": 74.7
-  },
-  {
-   "keyword": "استرجاع حساب سناب شات بدون إيميل",
-   "intent": "استعادة حساب",
-   "google_hits": 3,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب سناب شات",
-    "استرجاع حساب سناب شات بدون إيميل"
    ],
    "popularity": 51,
    "difficulty": 38,
@@ -3174,6 +3203,22 @@
    "opportunity": 74.2
   },
   {
+   "keyword": "استرجاع حساب سناب شات بدون إيميل",
+   "intent": "استعادة حساب",
+   "google_hits": 2,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب سناب شات"
+   ],
+   "popularity": 42,
+   "difficulty": 39,
+   "buyer_intent": 85,
+   "opportunity": 74.2
+  },
+  {
    "keyword": "استرجاع حساب سناب شات عن طريق الايميل",
    "intent": "استعادة حساب",
    "google_hits": 2,
@@ -3191,22 +3236,6 @@
   },
   {
    "keyword": "استرجاع حساب سناب شات مقفل مؤقتًا",
-   "intent": "استعادة حساب",
-   "google_hits": 2,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب سناب شات"
-   ],
-   "popularity": 42,
-   "difficulty": 39,
-   "buyer_intent": 85,
-   "opportunity": 74.2
-  },
-  {
-   "keyword": "استرجاع حساب سناب شات بعد حذفه",
    "intent": "استعادة حساب",
    "google_hits": 2,
    "bing_hits": 0,
@@ -3249,22 +3278,6 @@
    "seeds": [
     "استرجاع حساب",
     "استرجاع حساب انستقرام"
-   ],
-   "popularity": 42,
-   "difficulty": 39,
-   "buyer_intent": 85,
-   "opportunity": 74.2
-  },
-  {
-   "keyword": "استرجاع حساب تيك توك بدون رقم هاتف وايميل",
-   "intent": "استعادة حساب",
-   "google_hits": 2,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب تيك توك"
    ],
    "popularity": 42,
    "difficulty": 39,
@@ -3586,22 +3599,6 @@
    "opportunity": 74.2
   },
   {
-   "keyword": "استرجاع حساب تيك توك اذا نسيت كلمة السر والايميل ورقم",
-   "intent": "استعادة حساب",
-   "google_hits": 2,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب تيك توك"
-   ],
-   "popularity": 42,
-   "difficulty": 39,
-   "buyer_intent": 85,
-   "opportunity": 74.2
-  },
-  {
    "keyword": "استرجاع حساب جيميل اذا نسيت كلمة السر ورقم الهاتف",
    "intent": "استعادة حساب",
    "google_hits": 2,
@@ -3631,6 +3628,22 @@
    "popularity": 42,
    "difficulty": 39,
    "buyer_intent": 85,
+   "opportunity": 74.2
+  },
+  {
+   "keyword": "تهكير حساب فيسبوك شخص اخر",
+   "intent": "اختراق وأدوات",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "تهكير حساب"
+   ],
+   "popularity": 31,
+   "difficulty": 23,
+   "buyer_intent": 72,
    "opportunity": 74.2
   },
   {
@@ -3667,6 +3680,22 @@
   },
   {
    "keyword": "استرجاع حساب انستقرام عن طريق رقم الهاتف",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب انستقرام"
+   ],
+   "popularity": 33,
+   "difficulty": 41,
+   "buyer_intent": 85,
+   "opportunity": 73.3
+  },
+  {
+   "keyword": "استرجاع حساب انستقرام محذوف بعد 30 يوم",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -3795,6 +3824,22 @@
   },
   {
    "keyword": "استرجاع حساب جيميل عن طريق رقم الهاتف",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب جيميل"
+   ],
+   "popularity": 33,
+   "difficulty": 41,
+   "buyer_intent": 85,
+   "opportunity": 73.3
+  },
+  {
+   "keyword": "استرجاع حساب جيميل بدون رقم الهاتف",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -4178,7 +4223,7 @@
    "opportunity": 73.3
   },
   {
-   "keyword": "استرجاع حساب تيك توك اسم المستخدم",
+   "keyword": "استرجاع حساب تيك توك الابلاغ عن مشكلة",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -4210,7 +4255,23 @@
    "opportunity": 73.3
   },
   {
-   "keyword": "استرجاع حساب تيك توك الابلاغ عن مشكلة",
+   "keyword": "استرجاع حساب تيك توك اسم المستخدم",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب تيك توك"
+   ],
+   "popularity": 33,
+   "difficulty": 41,
+   "buyer_intent": 85,
+   "opportunity": 73.3
+  },
+  {
+   "keyword": "استرجاع حساب تيك توك المحظور نهائيا",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -4291,6 +4352,22 @@
   },
   {
    "keyword": "استرجاع حساب تيك توك مبند نهائي",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب تيك توك"
+   ],
+   "popularity": 33,
+   "difficulty": 41,
+   "buyer_intent": 85,
+   "opportunity": 73.3
+  },
+  {
+   "keyword": "استرجاع حساب تيك توك اذا نسيت كلمة السر والايميل ورقم",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -4546,22 +4623,6 @@
    "opportunity": 73.3
   },
   {
-   "keyword": "استرجاع حساب فيس بوك نسيت البريد الالكتروني",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب فيس بوك"
-   ],
-   "popularity": 33,
-   "difficulty": 41,
-   "buyer_intent": 85,
-   "opportunity": 73.3
-  },
-  {
    "keyword": "استرجاع حساب فيس بوك معطل نهائيا",
    "intent": "استعادة حساب",
    "google_hits": 1,
@@ -4611,6 +4672,22 @@
   },
   {
    "keyword": "استرجاع حساب فيس بوك عن طريق نسخ الرابط",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب فيس بوك"
+   ],
+   "popularity": 33,
+   "difficulty": 41,
+   "buyer_intent": 85,
+   "opportunity": 73.3
+  },
+  {
+   "keyword": "نموذج استرجاع حساب فيس بوك معطل",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -4962,22 +5039,6 @@
    "opportunity": 73.3
   },
   {
-   "keyword": "استرجاع حساب جوجل نسيت كلمة السر",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب جوجل"
-   ],
-   "popularity": 33,
-   "difficulty": 41,
-   "buyer_intent": 85,
-   "opportunity": 73.3
-  },
-  {
    "keyword": "استرجاع حساب جوجل بدون رقم الهاتف بعد الفورمات",
    "intent": "استعادة حساب",
    "google_hits": 1,
@@ -5138,6 +5199,22 @@
    "opportunity": 73.3
   },
   {
+   "keyword": "استرجاع حساب فيس بوك عن طريق الاسم القديم",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب فيس بوك عن طريق الاسم"
+   ],
+   "popularity": 33,
+   "difficulty": 41,
+   "buyer_intent": 85,
+   "opportunity": 73.3
+  },
+  {
    "keyword": "استرجاع حساب فيس بوك عن طريق الاسم facebook com",
    "intent": "استعادة حساب",
    "google_hits": 1,
@@ -5170,39 +5247,23 @@
    "opportunity": 73.3
   },
   {
+   "keyword": "استرجاع حساب فيس بوك عن طريق الاسم تم اختراقه",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب فيس بوك عن طريق الاسم"
+   ],
+   "popularity": 33,
+   "difficulty": 41,
+   "buyer_intent": 85,
+   "opportunity": 73.3
+  },
+  {
    "keyword": "استرجاع حساب فيس بوك عن طريق الاسم وتاريخ الميلاد",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب فيس بوك عن طريق الاسم"
-   ],
-   "popularity": 33,
-   "difficulty": 41,
-   "buyer_intent": 85,
-   "opportunity": 73.3
-  },
-  {
-   "keyword": "استرجاع حساب فيس بوك عن طريق الاسم القديم",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب فيس بوك عن طريق الاسم"
-   ],
-   "popularity": 33,
-   "difficulty": 41,
-   "buyer_intent": 85,
-   "opportunity": 73.3
-  },
-  {
-   "keyword": "استرجاع حساب فيس بوك عن طريق الاسم مسروق",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -5227,6 +5288,38 @@
    ],
    "seeds": [
     "استرجاع حساب فيس بوك عن طريق الاسم"
+   ],
+   "popularity": 33,
+   "difficulty": 41,
+   "buyer_intent": 85,
+   "opportunity": 73.3
+  },
+  {
+   "keyword": "استرجاع حساب تيك توك بدون رقم هاتف بدون ايميل",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب تيك توك بدون رقم هاتف وايميل"
+   ],
+   "popularity": 33,
+   "difficulty": 41,
+   "buyer_intent": 85,
+   "opportunity": 73.3
+  },
+  {
+   "keyword": "استعادة حساب جيميل بدون التحقق بخطوتين",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استعادة حساب جيميل"
    ],
    "popularity": 33,
    "difficulty": 41,
@@ -5330,22 +5423,6 @@
    "opportunity": 73.3
   },
   {
-   "keyword": "استعادة حساب سناب بدون ايميل ورقم جوال",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استعادة حساب سناب"
-   ],
-   "popularity": 33,
-   "difficulty": 41,
-   "buyer_intent": 85,
-   "opportunity": 73.3
-  },
-  {
    "keyword": "استعادة حساب انستقرام بدون ايميل ورقم",
    "intent": "استعادة حساب",
    "google_hits": 1,
@@ -5355,6 +5432,22 @@
    ],
    "seeds": [
     "استعادة حساب انستقرام"
+   ],
+   "popularity": 33,
+   "difficulty": 41,
+   "buyer_intent": 85,
+   "opportunity": 73.3
+  },
+  {
+   "keyword": "استعادة حساب سناب بدون ايميل ورقم جوال",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استعادة حساب سناب"
    ],
    "popularity": 33,
    "difficulty": 41,
@@ -5506,55 +5599,7 @@
    "opportunity": 73.3
   },
   {
-   "keyword": "استرجاع حساب سناب شات محظور مؤقتا",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب سناب شات محظور"
-   ],
-   "popularity": 33,
-   "difficulty": 41,
-   "buyer_intent": 85,
-   "opportunity": 73.3
-  },
-  {
-   "keyword": "استرجاع حساب سناب شات محظور دائم",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب سناب شات محظور"
-   ],
-   "popularity": 33,
-   "difficulty": 41,
-   "buyer_intent": 85,
-   "opportunity": 73.3
-  },
-  {
-   "keyword": "استرجاع حساب سناب شات بدون ايميل او رقم",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب سناب شات بدون إيميل"
-   ],
-   "popularity": 33,
-   "difficulty": 41,
-   "buyer_intent": 85,
-   "opportunity": 73.3
-  },
-  {
-   "keyword": "استرجاع حساب سناب شات محظور",
+   "keyword": "استرجاع حساب سناب شات القديم",
    "intent": "استعادة حساب",
    "google_hits": 3,
    "bing_hits": 0,
@@ -5562,8 +5607,7 @@
     "google"
    ],
    "seeds": [
-    "استرجاع حساب سناب شات",
-    "استرجاع حساب سناب شات محظور"
+    "استرجاع حساب سناب شات"
    ],
    "popularity": 49,
    "difficulty": 42,
@@ -5742,6 +5786,22 @@
    "seeds": [
     "استعادة حساب",
     "استعادة حساب محظور تيك توك"
+   ],
+   "popularity": 40,
+   "difficulty": 43,
+   "buyer_intent": 85,
+   "opportunity": 72.4
+  },
+  {
+   "keyword": "استرجاع حساب سناب شات محظور",
+   "intent": "استعادة حساب",
+   "google_hits": 2,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب سناب شات"
    ],
    "popularity": 40,
    "difficulty": 43,
@@ -5995,6 +6055,22 @@
    "opportunity": 72.2
   },
   {
+   "keyword": "انتحال شخصية معينة والتشبه بجميع جوانبها رشفة",
+   "intent": "كشف هوية / OSINT",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "انتحال شخصية"
+   ],
+   "popularity": 33,
+   "difficulty": 19,
+   "buyer_intent": 65,
+   "opportunity": 72.2
+  },
+  {
    "keyword": "حساب وهمي 10 دقائق سوني 4",
    "intent": "كشف هوية / OSINT",
    "google_hits": 1,
@@ -6139,22 +6215,6 @@
    "opportunity": 71.5
   },
   {
-   "keyword": "استرجاع حساب جيميل برقم الهاتف",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب جيميل"
-   ],
-   "popularity": 31,
-   "difficulty": 45,
-   "buyer_intent": 85,
-   "opportunity": 71.5
-  },
-  {
    "keyword": "تم اختراق حسابي على واتساب",
    "intent": "استعادة حساب",
    "google_hits": 1,
@@ -6212,22 +6272,6 @@
    ],
    "seeds": [
     "كشف هوية حساب"
-   ],
-   "popularity": 31,
-   "difficulty": 45,
-   "buyer_intent": 85,
-   "opportunity": 71.5
-  },
-  {
-   "keyword": "استرجاع حساب سناب شات القديم",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب سناب شات"
    ],
    "popularity": 31,
    "difficulty": 45,
@@ -6635,7 +6679,7 @@
    "opportunity": 71.5
   },
   {
-   "keyword": "استرجاع حساب فيس بوك المسروق",
+   "keyword": "استرجاع حساب فيس بوك المغلق",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -6651,7 +6695,7 @@
    "opportunity": 71.5
   },
   {
-   "keyword": "استرجاع حساب فيس بوك المغلق",
+   "keyword": "استرجاع حساب فيس بوك المسروق",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -6939,38 +6983,6 @@
    "opportunity": 71.5
   },
   {
-   "keyword": "استعادة حساب سناب محذوف نهائيا",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استعادة حساب سناب"
-   ],
-   "popularity": 31,
-   "difficulty": 45,
-   "buyer_intent": 85,
-   "opportunity": 71.5
-  },
-  {
-   "keyword": "استعادة حساب سناب برقم الجوال",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استعادة حساب سناب"
-   ],
-   "popularity": 31,
-   "difficulty": 45,
-   "buyer_intent": 85,
-   "opportunity": 71.5
-  },
-  {
    "keyword": "استعادة حساب انستقرام معطل نهائيا",
    "intent": "استعادة حساب",
    "google_hits": 1,
@@ -7019,7 +7031,7 @@
    "opportunity": 71.5
   },
   {
-   "keyword": "استعادة حساب انستقرام برقم الجوال",
+   "keyword": "استعادة حساب سناب محذوف نهائيا",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -7027,7 +7039,23 @@
     "google"
    ],
    "seeds": [
-    "استعادة حساب انستقرام"
+    "استعادة حساب سناب"
+   ],
+   "popularity": 31,
+   "difficulty": 45,
+   "buyer_intent": 85,
+   "opportunity": 71.5
+  },
+  {
+   "keyword": "استعادة حساب سناب برقم الجوال",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استعادة حساب سناب"
    ],
    "popularity": 31,
    "difficulty": 45,
@@ -7067,23 +7095,6 @@
    "opportunity": 71.1
   },
   {
-   "keyword": "استرجاع حساب سناب شات",
-   "intent": "استعادة حساب",
-   "google_hits": 4,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب",
-    "استرجاع حساب سناب شات"
-   ],
-   "popularity": 56,
-   "difficulty": 47,
-   "buyer_intent": 85,
-   "opportunity": 70.6
-  },
-  {
    "keyword": "حسابي موقوف في تويتر",
    "intent": "استعادة حساب",
    "google_hits": 4,
@@ -7100,6 +7111,22 @@
    "difficulty": 47,
    "buyer_intent": 85,
    "opportunity": 70.6
+  },
+  {
+   "keyword": "انتحال شخصية في القانون العراقي",
+   "intent": "كشف هوية / OSINT",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "انتحال شخصية"
+   ],
+   "popularity": 31,
+   "difficulty": 23,
+   "buyer_intent": 65,
+   "opportunity": 70.4
   },
   {
    "keyword": "حسابي موقوف في تويتر كيف ارجعه",
@@ -7147,6 +7174,23 @@
    "seeds": [
     "استرجاع حساب",
     "استرجاع حساب تيك توك"
+   ],
+   "popularity": 47,
+   "difficulty": 49,
+   "buyer_intent": 85,
+   "opportunity": 69.7
+  },
+  {
+   "keyword": "استرجاع حساب سناب شات",
+   "intent": "استعادة حساب",
+   "google_hits": 3,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب",
+    "استرجاع حساب سناب شات"
    ],
    "popularity": 47,
    "difficulty": 49,
@@ -7222,6 +7266,22 @@
    "difficulty": 49,
    "buyer_intent": 85,
    "opportunity": 69.7
+  },
+  {
+   "keyword": "ابتزاز عاطفي بالانجليزي",
+   "intent": "ابتزاز وتهديد",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "ابتزاز"
+   ],
+   "popularity": 27,
+   "difficulty": 19,
+   "buyer_intent": 60,
+   "opportunity": 69.5
   },
   {
    "keyword": "ابتزاز الكتروني صور",
@@ -7489,23 +7549,6 @@
    "opportunity": 69.0
   },
   {
-   "keyword": "كيف استرجاع حساب سناب شات بدون ايميل ورقم جوال",
-   "intent": "استعادة حساب",
-   "google_hits": 3,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب سناب شات",
-    "استرجاع حساب سناب شات بدون إيميل"
-   ],
-   "popularity": 51,
-   "difficulty": 20,
-   "buyer_intent": 60,
-   "opportunity": 69.0
-  },
-  {
    "keyword": "حسابي محظور في الراجحي",
    "intent": "استعادة حساب",
    "google_hits": 3,
@@ -7516,6 +7559,23 @@
    "seeds": [
     "حسابي محظور",
     "حسابي محظور في الراجحي"
+   ],
+   "popularity": 47,
+   "difficulty": 27,
+   "buyer_intent": 65,
+   "opportunity": 68.6
+  },
+  {
+   "keyword": "حسابي محظور في تابي",
+   "intent": "استعادة حساب",
+   "google_hits": 3,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "حسابي محظور",
+    "حسابي محظور في تابي"
    ],
    "popularity": 47,
    "difficulty": 27,
@@ -7557,6 +7617,22 @@
    "opportunity": 68.6
   },
   {
+   "keyword": "كيف استرجاع حساب سناب شات بدون ايميل ورقم جوال",
+   "intent": "استعادة حساب",
+   "google_hits": 2,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب سناب شات"
+   ],
+   "popularity": 42,
+   "difficulty": 21,
+   "buyer_intent": 60,
+   "opportunity": 68.6
+  },
+  {
    "keyword": "كيفية استرجاع حساب انستقرام نسيت كلمة السر ورقم الهاتف 2023",
    "intent": "استعادة حساب",
    "google_hits": 2,
@@ -7590,22 +7666,6 @@
   },
   {
    "keyword": "استرجاع حساب انستقرام محذوف",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب انستقرام"
-   ],
-   "popularity": 29,
-   "difficulty": 52,
-   "buyer_intent": 85,
-   "opportunity": 68.4
-  },
-  {
-   "keyword": "استرجاع حساب انستقرام معطل",
    "intent": "استعادة حساب",
    "google_hits": 1,
    "bing_hits": 0,
@@ -8325,6 +8385,22 @@
    "opportunity": 68.4
   },
   {
+   "keyword": "استرجاع حساب جوجل مسروق",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استرجاع حساب جوجل"
+   ],
+   "popularity": 29,
+   "difficulty": 52,
+   "buyer_intent": 85,
+   "opportunity": 68.4
+  },
+  {
    "keyword": "استعادة حساب جوجل مقفل",
    "intent": "استعادة حساب",
    "google_hits": 1,
@@ -8357,22 +8433,6 @@
    "opportunity": 68.4
   },
   {
-   "keyword": "استعادة حساب جيميل قديم",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استعادة حساب جيميل"
-   ],
-   "popularity": 29,
-   "difficulty": 52,
-   "buyer_intent": 85,
-   "opportunity": 68.4
-  },
-  {
    "keyword": "استعادة حساب جيميل مسروق",
    "intent": "استعادة حساب",
    "google_hits": 1,
@@ -8398,38 +8458,6 @@
    ],
    "seeds": [
     "استعادة حساب ابل"
-   ],
-   "popularity": 29,
-   "difficulty": 52,
-   "buyer_intent": 85,
-   "opportunity": 68.4
-  },
-  {
-   "keyword": "استعادة حساب سناب محذوف",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استعادة حساب سناب"
-   ],
-   "popularity": 29,
-   "difficulty": 52,
-   "buyer_intent": 85,
-   "opportunity": 68.4
-  },
-  {
-   "keyword": "استعادة حساب سناب محظور",
-   "intent": "استعادة حساب",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استعادة حساب سناب"
    ],
    "popularity": 29,
    "difficulty": 52,
@@ -8478,6 +8506,54 @@
    ],
    "seeds": [
     "استعادة حساب انستقرام"
+   ],
+   "popularity": 29,
+   "difficulty": 52,
+   "buyer_intent": 85,
+   "opportunity": 68.4
+  },
+  {
+   "keyword": "استعادة حساب انستقرام معلق",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استعادة حساب انستقرام"
+   ],
+   "popularity": 29,
+   "difficulty": 52,
+   "buyer_intent": 85,
+   "opportunity": 68.4
+  },
+  {
+   "keyword": "استعادة حساب سناب محذوف",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استعادة حساب سناب"
+   ],
+   "popularity": 29,
+   "difficulty": 52,
+   "buyer_intent": 85,
+   "opportunity": 68.4
+  },
+  {
+   "keyword": "استعادة حساب سناب محظور",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "استعادة حساب سناب"
    ],
    "popularity": 29,
    "difficulty": 52,
@@ -9552,6 +9628,23 @@
    "opportunity": 66.6
   },
   {
+   "keyword": "حسابي مخترق تلجرام",
+   "intent": "استعادة حساب",
+   "google_hits": 3,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "حسابي مخترق",
+    "حسابي مخترق تلجرام"
+   ],
+   "popularity": 45,
+   "difficulty": 56,
+   "buyer_intent": 85,
+   "opportunity": 66.6
+  },
+  {
    "keyword": "حسابي مخترق تويتر",
    "intent": "استعادة حساب",
    "google_hits": 3,
@@ -9562,6 +9655,23 @@
    "seeds": [
     "حسابي مخترق",
     "حسابي مخترق تويتر"
+   ],
+   "popularity": 45,
+   "difficulty": 56,
+   "buyer_intent": 85,
+   "opportunity": 66.6
+  },
+  {
+   "keyword": "حسابي مخترق واتساب",
+   "intent": "استعادة حساب",
+   "google_hits": 3,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "حسابي مخترق",
+    "حسابي مخترق واتساب"
    ],
    "popularity": 45,
    "difficulty": 56,
@@ -10084,6 +10194,22 @@
    "opportunity": 65.8
   },
   {
+   "keyword": "كيف اعرف حسابي مخترق واتساب",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "حسابي مخترق واتساب"
+   ],
+   "popularity": 31,
+   "difficulty": 27,
+   "buyer_intent": 60,
+   "opportunity": 65.8
+  },
+  {
    "keyword": "استرجاع حساب انستقرام",
    "intent": "استعادة حساب",
    "google_hits": 1,
@@ -10259,6 +10385,22 @@
    "difficulty": 44,
    "buyer_intent": 72,
    "opportunity": 64.8
+  },
+  {
+   "keyword": "كيف اعرف ان حسابي محظور في تابي",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "حسابي محظور في تابي"
+   ],
+   "popularity": 33,
+   "difficulty": 6,
+   "buyer_intent": 40,
+   "opportunity": 64.3
   },
   {
    "keyword": "كيفية رجوع حساب انستا باي",
@@ -10485,23 +10627,7 @@
    "opportunity": 64.1
   },
   {
-   "keyword": "انتحال شخصية ضابط",
-   "intent": "كشف هوية / OSINT",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "انتحال شخصية"
-   ],
-   "popularity": 27,
-   "difficulty": 37,
-   "buyer_intent": 65,
-   "opportunity": 64.1
-  },
-  {
-   "keyword": "انتحال شخصية عبدالمجيد",
+   "keyword": "انتحال شخصية فيسبوك",
    "intent": "كشف هوية / OSINT",
    "google_hits": 1,
    "bing_hits": 0,
@@ -10550,22 +10676,6 @@
   },
   {
    "keyword": "حساب وهمي تيك",
-   "intent": "كشف هوية / OSINT",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "حساب وهمي"
-   ],
-   "popularity": 27,
-   "difficulty": 37,
-   "buyer_intent": 65,
-   "opportunity": 64.1
-  },
-  {
-   "keyword": "حساب وهمي قوقل",
    "intent": "كشف هوية / OSINT",
    "google_hits": 1,
    "bing_hits": 0,
@@ -10934,6 +11044,38 @@
    ],
    "seeds": [
     "اختراق حساب"
+   ],
+   "popularity": 29,
+   "difficulty": 52,
+   "buyer_intent": 72,
+   "opportunity": 61.2
+  },
+  {
+   "keyword": "اختراق حسابات تيك توك",
+   "intent": "اختراق وأدوات",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "اختراق حساب"
+   ],
+   "popularity": 29,
+   "difficulty": 52,
+   "buyer_intent": 72,
+   "opportunity": 61.2
+  },
+  {
+   "keyword": "تهكير حساب فيس بوك",
+   "intent": "اختراق وأدوات",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "تهكير حساب"
    ],
    "popularity": 29,
    "difficulty": 52,
@@ -11347,22 +11489,6 @@
    "opportunity": 58.0
   },
   {
-   "keyword": "اختراق حساب جيميل",
-   "intent": "اختراق وأدوات",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "اختراق حساب"
-   ],
-   "popularity": 27,
-   "difficulty": 59,
-   "buyer_intent": 72,
-   "opportunity": 58.0
-  },
-  {
    "keyword": "اختراق حساب جوجل",
    "intent": "اختراق وأدوات",
    "google_hits": 1,
@@ -11469,22 +11595,6 @@
    ],
    "seeds": [
     "رجوع حساب"
-   ],
-   "popularity": 29,
-   "difficulty": 52,
-   "buyer_intent": 65,
-   "opportunity": 57.4
-  },
-  {
-   "keyword": "انتحال شخصية تيك توك",
-   "intent": "كشف هوية / OSINT",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "انتحال شخصية"
    ],
    "popularity": 29,
    "difficulty": 52,
@@ -11926,23 +12036,6 @@
    "opportunity": 56.6
   },
   {
-   "keyword": "حسابي محظور انستقرام",
-   "intent": "استعادة حساب",
-   "google_hits": 4,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "حسابي محظور",
-    "حسابي محظور انستقرام"
-   ],
-   "popularity": 54,
-   "difficulty": 54,
-   "buyer_intent": 65,
-   "opportunity": 56.5
-  },
-  {
    "keyword": "كلمات مرور قوية للواي فاي",
    "intent": "حماية وتأمين",
    "google_hits": 1,
@@ -12151,6 +12244,38 @@
    "opportunity": 54.2
   },
   {
+   "keyword": "حساب وهمي جيميل",
+   "intent": "كشف هوية / OSINT",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "حساب وهمي"
+   ],
+   "popularity": 27,
+   "difficulty": 59,
+   "buyer_intent": 65,
+   "opportunity": 54.2
+  },
+  {
+   "keyword": "حسابي محظور انستقرام",
+   "intent": "استعادة حساب",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "حسابي محظور"
+   ],
+   "popularity": 27,
+   "difficulty": 59,
+   "buyer_intent": 65,
+   "opportunity": 54.2
+  },
+  {
    "keyword": "حساب مقفل انستقرام",
    "intent": "استعادة حساب",
    "google_hits": 1,
@@ -12181,22 +12306,6 @@
    "difficulty": 59,
    "buyer_intent": 65,
    "opportunity": 54.2
-  },
-  {
-   "keyword": "استرجاع سناب شات بدون ايميل ورقم",
-   "intent": "عام",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب سناب شات بدون إيميل"
-   ],
-   "popularity": 33,
-   "difficulty": 41,
-   "buyer_intent": 50,
-   "opportunity": 54.1
   },
   {
    "keyword": "هكر أخلاقي",
@@ -12519,22 +12628,6 @@
    "opportunity": 52.4
   },
   {
-   "keyword": "استرجاع سناب شات بدون ايميل",
-   "intent": "عام",
-   "google_hits": 1,
-   "bing_hits": 0,
-   "engines": [
-    "google"
-   ],
-   "seeds": [
-    "استرجاع حساب سناب شات بدون إيميل"
-   ],
-   "popularity": 31,
-   "difficulty": 45,
-   "buyer_intent": 50,
-   "opportunity": 52.2
-  },
-  {
    "keyword": "كيف تصبح خبير امن معلومات",
    "intent": "خدمات تجارية",
    "google_hits": 1,
@@ -12709,6 +12802,22 @@
    "difficulty": 23,
    "buyer_intent": 30,
    "opportunity": 51.1
+  },
+  {
+   "keyword": "اختراق واتساب عبر الرقم",
+   "intent": "اختراق وأدوات",
+   "google_hits": 1,
+   "bing_hits": 0,
+   "engines": [
+    "google"
+   ],
+   "seeds": [
+    "اختراق واتساب"
+   ],
+   "popularity": 29,
+   "difficulty": 52,
+   "buyer_intent": 52,
+   "opportunity": 50.2
   },
   {
    "keyword": "حماية الحسابات البنكية",
