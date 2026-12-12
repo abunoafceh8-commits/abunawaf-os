@@ -1,46 +1,25 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T05:41:01+00:00",
+  "generated_at": "2026-12-12T05:40:42+00:00",
   "window_hours": 48,
   "window_used_hours": 48,
   "widened": false,
   "inside_window": 0,
-  "older_count": 1,
+  "older_count": 0,
   "undated_count": 18,
   "focus": "x",
   "queries": 632,
-  "raw_results": 89,
+  "raw_results": 221,
   "x_status_found": 0,
-  "x_profiles_found": 0,
-  "unique_leads": 19,
-  "from_archive": 19,
+  "x_profiles_found": 1,
+  "unique_leads": 18,
+  "from_archive": 18,
   "hot": 7,
   "x_leads": 2,
   "engine": "Bing RSS + Yahoo + Google News + X Syndication",
-  "elapsed_s": 216
+  "elapsed_s": 239
  },
  "leads": [
-  {
-   "id": "cf0bf44171",
-   "title": "بعد أن وقعت طالبة ضحية لعملية احتيال تتعلق برابط مستند مجاني، تم اختراق حسابها على فيسبوك وتعرضت للتهديد. - Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjhCQ1p1OXBUSy14RUgwVkdxQVhqa25JaWRJSnVfQXg0MWRJeXJHMndMUXkxeDVLVzNqeUtBM3lQRVFZMkpyUGlLbHZTS0RfTy1qV0pjay1nNFNsWGdhMVF1QmR0dm5wQVZJeExqS0NXZTRKUEVFdld6OGFpUFJrTTRDa3Mxd3FCQkhpa2FIUDE2Ul93bkxEWHY4LWZoZVJobnUw?oc=5",
-   "snippet": "",
-   "platform": "ويب",
-   "kind": "منشور/موضوع",
-   "service": "اختراق/تحصين",
-   "score": 61,
-   "tier": "دافئ",
-   "signals": [
-    "اختراق",
-    "احتيال",
-    "فيسبوك"
-   ],
-   "query": "news",
-   "age_hours": 697.2,
-   "created_at": "",
-   "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
-   "fresh": false
-  },
   {
    "id": "p_irhf2",
    "title": "الحساب مقفل (@irhf2) / X",
