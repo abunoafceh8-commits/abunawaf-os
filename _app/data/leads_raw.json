@@ -1,45 +1,46 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T17:06:58+00:00",
+  "generated_at": "2026-12-21T05:01:35+00:00",
   "window_hours": 48,
   "window_used_hours": 48,
   "widened": false,
-  "inside_window": 0,
+  "inside_window": 1,
   "older_count": 1,
   "undated_count": 18,
   "focus": "x",
   "queries": 632,
-  "raw_results": 1189,
+  "raw_results": 239,
   "x_status_found": 0,
-  "x_profiles_found": 6,
-  "unique_leads": 19,
-  "from_archive": 18,
+  "x_profiles_found": 0,
+  "unique_leads": 20,
+  "from_archive": 19,
   "hot": 6,
   "x_leads": 2,
   "engine": "Bing RSS + Yahoo + Google News + X Syndication",
-  "elapsed_s": 202
+  "elapsed_s": 212
  },
  "leads": [
   {
-   "id": "2e0ccfe25e",
-   "title": "كيف تستعيد حساب فيسبوك المسروق؟ | تكنولوجيا | الجزيرة نت",
-   "url": "https://www.aljazeera.net/tech/2023/4/19/%d9%83%d9%8a%d9%81-%d8%aa%d8%b3%d8%aa%d8%b9%d9%8a%d8%af-%d8%ad%d8%b3%d8%a7%d8%a8-%d9%81%d9%8a%d8%b3%d8%a8%d9%88%d9%83-%d8%a7%d9%84%d9%85%d8%b3%d8%b1%d9%88%d9%82%d8%9f",
-   "snippet": "من الممكن أن يتعرض حسابك على فيسبوك للسرقة دون أن تطرد منه بالضرورة، ففي بعض الأحيان يقوم المتسلسل باستعمال حسابك لفترة قبل أن يطردك منه. ويمكنك اكتشاف ذلك في حال لاحظت تغييرا في بريدك الإلكتروني أو رقم هاتفك أو أي من معلومات الاتصال، كما قد يكتفي المخترق بتغيير اسمك وتاريخ ميلادك ومعلوماتك الشخصية فقط، لذا يُنصح بتفقدها باستمرار.",
+   "id": "767793fd57",
+   "title": "حماية حساب واتساب: التحقق بخطوتين واسترجاع الحساب المسروق خطوة بخطوة - أقرأ 24",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU2Z0LUFPRlc1aFl0b3pBYmRiWEhhcnplbDMtalNGME5TTllXU09HbUJSUlhYWlRCUzd0OTV3QTA0dXktanhRbmhDRnJ5SVZZWUZSajFXTnNVSzA5Y3dZaGdqcHNfbVBoYmlOWGN0TFVza1lpZVZHV1pMU2JTUi1jYXF5OHE5RzZCaHhtUWlDc2JDQQ?oc=5",
+   "snippet": "",
    "platform": "ويب",
    "kind": "منشور/موضوع",
-   "service": "اختراق/تحصين",
-   "score": 69,
+   "service": "استعادة حساب مسروق",
+   "score": 73,
    "tier": "دافئ",
    "signals": [
     "مسروق",
-    "مخترق",
-    "فيسبوك"
+    "استرجاع",
+    "تحقق",
+    "واتساب"
    ],
-   "query": "\"تم اختراق حسابي\"",
-   "age_hours": null,
+   "query": "news",
+   "age_hours": 2.3,
    "created_at": "",
    "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
-   "fresh": false
+   "fresh": true
   },
   {
    "id": "dbf25ca00f",
@@ -57,7 +58,7 @@
     "واتساب"
    ],
    "query": "news",
-   "age_hours": 175.9,
+   "age_hours": 187.8,
    "created_at": "",
    "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
    "fresh": false
@@ -236,6 +237,27 @@
     "اختراق",
     "استعاده",
     "مساعده",
+    "فيسبوك"
+   ],
+   "query": "\"تم اختراق حسابي\"",
+   "age_hours": null,
+   "created_at": "",
+   "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
+   "fresh": false
+  },
+  {
+   "id": "2e0ccfe25e",
+   "title": "كيف تستعيد حساب فيسبوك المسروق؟ | تكنولوجيا | الجزيرة نت",
+   "url": "https://www.aljazeera.net/tech/2023/4/19/%d9%83%d9%8a%d9%81-%d8%aa%d8%b3%d8%aa%d8%b9%d9%8a%d8%af-%d8%ad%d8%b3%d8%a7%d8%a8-%d9%81%d9%8a%d8%b3%d8%a8%d9%88%d9%83-%d8%a7%d9%84%d9%85%d8%b3%d8%b1%d9%88%d9%82%d8%9f",
+   "snippet": "من الممكن أن يتعرض حسابك على فيسبوك للسرقة دون أن تطرد منه بالضرورة، ففي بعض الأحيان يقوم المتسلسل باستعمال حسابك لفترة قبل أن يطردك منه. ويمكنك اكتشاف ذلك في حال لاحظت تغييرا في بريدك الإلكتروني أو رقم هاتفك أو أي من معلومات الاتصال، كما قد يكتفي المخترق بتغيير اسمك وتاريخ ميلادك ومعلوماتك الشخصية فقط، لذا يُنصح بتفقدها باستمرار.",
+   "platform": "ويب",
+   "kind": "منشور/موضوع",
+   "service": "اختراق/تحصين",
+   "score": 69,
+   "tier": "دافئ",
+   "signals": [
+    "مسروق",
+    "مخترق",
     "فيسبوك"
    ],
    "query": "\"تم اختراق حسابي\"",
