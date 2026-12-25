@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T05:33:14+00:00",
+  "generated_at": "2026-12-25T18:36:22+00:00",
   "window_hours": 48,
   "window_used_hours": 48,
   "widened": false,
@@ -9,60 +9,17 @@
   "undated_count": 21,
   "focus": "x",
   "queries": 632,
-  "raw_results": 810,
+  "raw_results": 230,
   "x_status_found": 0,
   "x_profiles_found": 0,
   "unique_leads": 23,
-  "from_archive": 21,
+  "from_archive": 23,
   "hot": 7,
   "x_leads": 2,
   "engine": "Bing RSS + Yahoo + Google News + X Syndication",
-  "elapsed_s": 222
+  "elapsed_s": 210
  },
  "leads": [
-  {
-   "id": "73e2fb4b0d",
-   "title": "تم اختراق حسابي وتغير ايميل الحساب - Microsoft Q&A",
-   "url": "https://learn.microsoft.com/ar-sa/answers/questions/5689282/question-5689282",
-   "snippet": "يمكنك استخدام الموقع للحصول على تعليمات مفصلة حول كيفية استعادة حساب مخترق، وكخيار أخير، يمكنك التواصل مع دعم مايكروسوفت. هل كانت هذه الإجابة مفيدة؟ نعم‬. وجد 10+ شخصًا هذه الإجابة مفيدة.",
-   "platform": "منتدى/دعم",
-   "kind": "استغاثة منشورة",
-   "service": "اختراق/تحصين",
-   "score": 91,
-   "tier": "ساخن",
-   "signals": [
-    "مخترق",
-    "اختراق",
-    "استعاده",
-    "ضمير شخصي"
-   ],
-   "query": "\"تم اختراق حسابي\"",
-   "age_hours": null,
-   "created_at": "",
-   "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
-   "fresh": false
-  },
-  {
-   "id": "f39cd03de3",
-   "title": "لقد تم اختراق حسابي - Microsoft Q&A",
-   "url": "https://learn.microsoft.com/ar-sa/answers/questions/5236017/question-5236017",
-   "snippet": "نأسف للإزعاج. هل تقصد أن حساب Microsoft الخاص بك قد تم اختراقه؟ إذا تم تغيير عنوان البريد الإلكتروني وكلمة المرور لحسابك، فلن تتمكن من إرسال نموذج الاسترداد.",
-   "platform": "منتدى/دعم",
-   "kind": "منشور/موضوع",
-   "service": "اختراق/تحصين",
-   "score": 60,
-   "tier": "دافئ",
-   "signals": [
-    "اختراق",
-    "كلمه المرور",
-    "ضمير شخصي"
-   ],
-   "query": "\"تم اختراق حسابي\"",
-   "age_hours": null,
-   "created_at": "",
-   "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
-   "fresh": false
-  },
   {
    "id": "767793fd57",
    "title": "حماية حساب واتساب: التحقق بخطوتين واسترجاع الحساب المسروق خطوة بخطوة - أقرأ 24",
@@ -80,7 +37,7 @@
     "واتساب"
    ],
    "query": "news",
-   "age_hours": 98.8,
+   "age_hours": 111.9,
    "created_at": "",
    "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
    "fresh": false
@@ -101,7 +58,7 @@
     "واتساب"
    ],
    "query": "news",
-   "age_hours": 284.3,
+   "age_hours": 297.4,
    "created_at": "",
    "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
    "fresh": false
@@ -148,6 +105,28 @@
     "كلمه المرور"
    ],
    "query": "\"حسابي مسروق\"",
+   "age_hours": null,
+   "created_at": "",
+   "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
+   "fresh": false
+  },
+  {
+   "id": "73e2fb4b0d",
+   "title": "تم اختراق حسابي وتغير ايميل الحساب - Microsoft Q&A",
+   "url": "https://learn.microsoft.com/ar-sa/answers/questions/5689282/question-5689282",
+   "snippet": "يمكنك استخدام الموقع للحصول على تعليمات مفصلة حول كيفية استعادة حساب مخترق، وكخيار أخير، يمكنك التواصل مع دعم مايكروسوفت. هل كانت هذه الإجابة مفيدة؟ نعم‬. وجد 10+ شخصًا هذه الإجابة مفيدة.",
+   "platform": "منتدى/دعم",
+   "kind": "استغاثة منشورة",
+   "service": "اختراق/تحصين",
+   "score": 91,
+   "tier": "ساخن",
+   "signals": [
+    "مخترق",
+    "اختراق",
+    "استعاده",
+    "ضمير شخصي"
+   ],
+   "query": "\"تم اختراق حسابي\"",
    "age_hours": null,
    "created_at": "",
    "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
@@ -388,6 +367,27 @@
     "كلمه المرور"
    ],
    "query": "\"حسابي مقفل\"",
+   "age_hours": null,
+   "created_at": "",
+   "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
+   "fresh": false
+  },
+  {
+   "id": "f39cd03de3",
+   "title": "لقد تم اختراق حسابي - Microsoft Q&A",
+   "url": "https://learn.microsoft.com/ar-sa/answers/questions/5236017/question-5236017",
+   "snippet": "نأسف للإزعاج. هل تقصد أن حساب Microsoft الخاص بك قد تم اختراقه؟ إذا تم تغيير عنوان البريد الإلكتروني وكلمة المرور لحسابك، فلن تتمكن من إرسال نموذج الاسترداد.",
+   "platform": "منتدى/دعم",
+   "kind": "منشور/موضوع",
+   "service": "اختراق/تحصين",
+   "score": 60,
+   "tier": "دافئ",
+   "signals": [
+    "اختراق",
+    "كلمه المرور",
+    "ضمير شخصي"
+   ],
+   "query": "\"تم اختراق حسابي\"",
    "age_hours": null,
    "created_at": "",
    "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
