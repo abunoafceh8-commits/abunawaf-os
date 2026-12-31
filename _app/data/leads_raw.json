@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T23:33:42+00:00",
+  "generated_at": "2026-12-31T05:53:28+00:00",
   "window_hours": 48,
   "window_used_hours": 48,
   "widened": false,
@@ -9,15 +9,15 @@
   "undated_count": 23,
   "focus": "x",
   "queries": 632,
-  "raw_results": 455,
+  "raw_results": 313,
   "x_status_found": 0,
-  "x_profiles_found": 2,
+  "x_profiles_found": 1,
   "unique_leads": 25,
   "from_archive": 25,
   "hot": 7,
   "x_leads": 2,
   "engine": "Bing RSS + Yahoo + Google News + X Syndication",
-  "elapsed_s": 197
+  "elapsed_s": 229
  },
  "leads": [
   {
@@ -37,7 +37,7 @@
     "واتساب"
    ],
    "query": "news",
-   "age_hours": 236.9,
+   "age_hours": 243.2,
    "created_at": "",
    "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
    "fresh": false
@@ -58,7 +58,7 @@
     "واتساب"
    ],
    "query": "news",
-   "age_hours": 422.4,
+   "age_hours": 428.7,
    "created_at": "",
    "action": "ردّ على الموضوع أو تواصل عبر القناة المذكورة",
    "fresh": false
